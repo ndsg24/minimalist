@@ -7,8 +7,8 @@ import {
   CoverPhoto,
   CollectionIndex,
   type OpenAction,
-} from '@conce/storefront/shared/ui/molecules/proposal-cover';
-import { useStoreLinks } from '@conce/storefront/shared/designs/scope';
+} from '@shop/storefront/shared/ui/molecules/proposal-cover';
+import { useStoreLinks } from '@shop/storefront/shared/designs/scope';
 
 export function Hero({ onOpen }: { onOpen: OpenAction }) {
   const links = useStoreLinks();
@@ -18,7 +18,7 @@ export function Hero({ onOpen }: { onOpen: OpenAction }) {
   return (
     <section className="proposal-hero edition-cover">
       <div className="cover-copy">
-        <small className="eyebrow">Concepción / Chile</small>
+        <small className="eyebrow">{t('selection')}</small>
         <CoverTitle design="minimalist" />
         <p>{select('minimum')}</p>
         <Link className="editorial-link" href={links.catalog}>

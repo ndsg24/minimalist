@@ -12,9 +12,9 @@ export type MessageKey = keyof LocaleResources['common'];
 
 export const documentLanguages = { es: 'es-CL', en: 'en', pt: 'pt-BR' } as const;
 
-export const languageCookie = 'conce.language';
+export const languageCookie = 'minimalist.language';
 
-export const preferenceKey = 'conce.preferences';
+export const preferenceKey = 'minimalist.preferences';
 
 export function isLanguage(value: unknown): value is Language {
   return languages.some((language) => language === value);
